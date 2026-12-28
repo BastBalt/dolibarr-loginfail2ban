@@ -1,0 +1,12 @@
+# Dolibarr language file - loginfail2ban (fr_FR)
+Module210480Name = LoginFail2ban
+Module210480Desc = Échecs de connexion écrits dans syslog (ident dolibarr-auth), pour fail2ban
+LoginFail2banAbout = À propos de LoginFail2ban
+LoginFail2banAboutTab = À propos
+LoginFail2banPurpose = Ce module écrit chaque échec de connexion à l'interface web dans syslog, avec l'adresse IP réelle du client et le nom de l'instance. fail2ban peut alors bannir les attaques par force brute.
+LoginFail2banServerSide = Le module ne bannit rien lui-même : le filtre et la prison fail2ban s'installent sur le serveur (voir le README du projet). L'API REST n'est pas couverte par le module.
+LoginFail2banModuleId = Numéro du module
+LoginFail2banAuthor = Auteur
+LoginFail2banPublisher = Éditeur
+LoginFail2banGeneratedBy = Généré par
+LoginFail2banLicense = Licence
